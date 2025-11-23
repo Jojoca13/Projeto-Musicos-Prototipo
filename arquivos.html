@@ -1,0 +1,49 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arquivos — Plataforma Músicos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div class="title">Arquivos</div>
+          <div class="subtitle">Áudios, vídeos e imagens compartilhados.</div>
+        </div>
+      </div>
+      <div></div>
+    </header>
+
+    <aside class="sidebar">
+      <h3>Upload</h3>
+      <input type="file" style="color:var(--muted)" onchange="alert('Upload (protótipo)')">
+      <div style="height:12px"></div>
+      <label style="color:var(--muted)">Compartilhar por padrão?</label><br/>
+      <select><option>Sim</option><option>Não</option></select>
+    </aside>
+
+    <main class="main">
+      <section class="card">
+        <h4>Arquivos recentes</h4>
+        <p style="color:var(--muted)">Clique para visualizar (protótipo).</p>
+        <ul style="margin-top:12px;color:var(--muted)">
+          <li>ensaio_20nov.mp3</li>
+          <li>foto_setlist.jpg</li>
+          <li>solo_final.mp4</li>
+        </ul>
+      </section>
+    </main>
+
+    <aside class="panel">
+      <h3>Permissões</h3>
+      <p style="color:var(--muted)">Escolha se o arquivo será apenas visualizado ou compartilhado.</p>
+    </aside>
+  </div>
+</body>
+</html>

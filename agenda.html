@@ -1,0 +1,57 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agenda — Plataforma Músicos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div class="title">Agenda</div>
+          <div class="subtitle">Marque ensaios e shows.</div>
+        </div>
+      </div>
+      <div></div>
+    </header>
+
+    <aside class="sidebar">
+      <h3>Opções</h3>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <button class="btn" onclick="document.getElementById('event-form').style.display='block'">+ Novo evento</button>
+        <button class="btn ghost" onclick="alert('Sincronizar com Google Calendar (protótipo)')">Sincronizar</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="card">
+        <h4>Calendário (Protótipo)</h4>
+        <p style="color:var(--muted)">Lista simples de eventos.</p>
+        <ul style="margin-top:12px;color:var(--muted)">
+          <li>20 Nov 2025 — Ensaio — 19:00</li>
+          <li>22 Nov 2025 — Show — 21:00</li>
+        </ul>
+
+        <div id="event-form" style="display:none;margin-top:12px">
+          <h4>Criar evento</h4>
+          <label>Tipo: <select><option>Ensaio</option><option>Show</option></select></label><br/><br/>
+          <label>Data: <input type="date"></label><br/><br/>
+          <label>Hora: <input type="time"></label><br/><br/>
+          <label>Adicionar arquivos: <input type="file"></label><br/><br/>
+          <button class="btn" onclick="alert('Evento criado (protótipo)')">Salvar</button>
+        </div>
+      </section>
+    </main>
+
+    <aside class="panel">
+      <h3>Próximo evento</h3>
+      <p style="color:var(--muted)">20 Nov 2025 — Ensaio • 19:00</p>
+    </aside>
+  </div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repertório — Plataforma Músicos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div class="title">Repertório</div>
+          <div class="subtitle">Músicas salvas e setlists.</div>
+        </div>
+      </div>
+      <div></div>
+    </header>
+
+    <aside class="sidebar">
+      <h3>Setlists</h3>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <button class="nav-item">Show Sábado</button>
+        <button class="nav-item">Ensaio Terça</button>
+        <button class="nav-item">Culto Domingo</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="card">
+        <h4>Repertório Geral</h4>
+        <p style="color:var(--muted)">Arraste para ordenar (protótipo).</p>
+        <ol style="margin-top:12px;color:var(--muted)">
+          <li>Sweet Home — 04:20</li>
+          <li>Highway — 03:45</li>
+          <li>Blue Moon — 05:10</li>
+        </ol>
+      </section>
+    </main>
+
+    <aside class="panel">
+      <h3>Ações rápidas</h3>
+      <button class="btn" onclick="alert('Exportar setlist (protótipo)')">Exportar</button>
+      <button class="btn ghost" onclick="alert('Compartilhar com banda (protótipo)')">Compartilhar</button>
+    </aside>
+  </div>
+</body>
+</html>

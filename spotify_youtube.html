@@ -1,0 +1,66 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spotify / YouTube — Integração</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">M</div>
+        <div>
+          <div class="title">Integração Spotify / YouTube</div>
+          <div class="subtitle">Conecte suas contas e importe músicas.</div>
+        </div>
+      </div>
+      <div></div>
+    </header>
+
+    <aside class="sidebar">
+      <h3>Plataformas</h3>
+      <button class="nav-item" onclick="alert('Conectar Spotify (protótipo)')">Conectar Spotify</button>
+      <button class="nav-item" onclick="alert('Conectar YouTube (protótipo)')">Conectar YouTube</button>
+      <div style="height:12px"></div>
+      <h3>Favoritos</h3>
+      <div style="display:flex;flex-direction:column;gap:8px;color:var(--muted)">
+        <div>Playlist Banda</div>
+        <div>Músicas Curtidas</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <section class="card">
+        <h4>Explore e importe</h4>
+        <p style="color:var(--muted)">Lista de conteúdo (protótipo).</p>
+
+        <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:10px;border-radius:10px;background:rgba(255,255,255,0.02)">
+            <div><strong>Sweet Home</strong><div style="color:var(--muted);font-size:13px">Artista — 04:20</div></div>
+            <div style="display:flex;gap:8px">
+              <button class="btn" onclick="alert('Adicionado ao repertório (protótipo)')">+ Repertório</button>
+              <button class="btn ghost" onclick="alert('Vincular a cifra (protótipo)')">📎</button>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;padding:10px;border-radius:10px;background:rgba(255,255,255,0.02)">
+            <div><strong>Blue Moon</strong><div style="color:var(--muted);font-size:13px">Artista — 05:03</div></div>
+            <div style="display:flex;gap:8px">
+              <button class="btn" onclick="alert('Adicionado ao repertório (protótipo)')">+ Repertório</button>
+              <button class="btn ghost" onclick="alert('Vincular a cifra (protótipo)')">📎</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="panel">
+      <h3>Conexões</h3>
+      <p style="color:var(--muted)">Importar músicas adiciona ao Repertório e permite emparelhar cifras.</p>
+    </aside>
+  </div>
+</body>
+</html>
